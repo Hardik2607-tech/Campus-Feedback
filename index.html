@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Campus Feedback</h1>
+        <p class="subtitle">
+            Share your experience and help us improve.
+        </p>
+
+        <form id="feedbackForm" novalidate>
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name"
+                   maxlength="80" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email"
+                   maxlength="254" required>
+
+            <label for="feedback">Your Feedback</label>
+            <textarea id="feedback"
+                      placeholder="Write your feedback here..."
+                      minlength="10"
+                      maxlength="500"
+                      required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+        <p id="message" role="status" aria-live="polite"></p>
+
+        <div id="result" class="result" hidden>
+            <h2>Submitted Feedback</h2>
+            <p><strong>Name:</strong> <span id="displayName"></span></p>
+            <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+            <p><strong>Feedback:</strong></p>
+            <p id="displayFeedback" class="feedback-text"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
